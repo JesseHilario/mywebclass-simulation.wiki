@@ -6,7 +6,3 @@ Welcome to the mywebclass-simulation wiki!
 ## Project Analysis
 ## Devops and Site Reliability
 ## Product Development
-
-
-# User Stories go here
-## Themes: 
