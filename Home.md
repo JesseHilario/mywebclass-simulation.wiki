@@ -4,17 +4,6 @@ Welcome to the mywebclass-simulation wiki!
 [Sprint 1 Documentation](https://github.com/JesseHilario/mywebclass-simulation/blob/master/sprint_1.md)
 ## Theme: Product Development
 ## Initiatives:
-1.	Legal compliance
-2.	Internationalization
-3.	SEO optimization
-4.	Web accessibility
-5.	Responsive web design
-6.	GDPR compliance
-7.	Automated testing
-8.	Deployment and monitoring
-9.	Performance optimization
-10.	Documentation and support
-
 ### 1. Legal Compliance Initiative
 - Conduct Legal Research and Review
 - Implement Changes for Legal Compliance
