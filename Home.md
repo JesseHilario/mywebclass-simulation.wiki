@@ -1,7 +1,7 @@
 Welcome to the mywebclass-simulation wiki!
 
-# [Sprint 1 Agile Documentation](https://github.com/JesseHilario/mywebclass-simulation/blob/master/sprint_1.md)
-*Agile Documentation*
+# Sprint 1 Agile Documentation
+[Sprint 1 Documentation](https://github.com/JesseHilario/mywebclass-simulation/blob/master/sprint_1.md)
 ## Theme: Product Development
 ## Initiatives:
 1.	Legal compliance
