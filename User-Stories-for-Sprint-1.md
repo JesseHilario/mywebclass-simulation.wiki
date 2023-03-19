@@ -13,7 +13,7 @@
 
 ## User Story 2:
 "As a developer, I want to implement necessary changes based on the legal team's recommendations to ensure the website is legally compliant."
-Priority: [Assign a priority to the epic]
+* Priority: [Assign a priority to the epic]
 * Estimated Effort: [Estimate the effort required to complete the epic]
 * Story Points: [Use the Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) to assign story points to each user story based on its estimated effort required]
 * Acceptance Criteria: [Clearly define what must be accomplished for each user story to be considered complete. Define positive and negative situations such as user entering in wrong data or making a mistake somehow]
