@@ -20,6 +20,8 @@ Deadline: [Set deadlines early, so you have time to account for unexpected situa
 ## User Story 2:
 
 As a developer, I want to implement necessary changes based on the legal team's recommendations to ensure the website is legally compliant.
+
+
 [Legal Compliance Initiative](https://github.com/JesseHilario/mywebclass-simulation/wiki#1-legal-compliance-initiative): Implement Changes for Legal Compliance epic
 
 As a tester, I want to perform testing to ensure that the website's legal compliance changes have been implemented correctly and are working as expected.
@@ -28,32 +30,30 @@ Develop a Process for Ongoing Legal Compliance Review epic
 
 
 
-# Initiative 2. Internationalization Initiative
+
+# 2. Internationalization Initiative
 ## User Story 1
 
-# Initiative 2. Internationalization Initiative
+# 3. SEO Optimization Initiative
 ## User Story 1
 
-# Initiative 3. SEO Optimization Initiative
+# 4. Web Accessibility Initiative
 ## User Story 1
 
-# Initiative 4. Web Accessibility Initiative
+# 5. Responsive Web Design Initiative
 ## User Story 1
 
-# Initiative 5. Responsive Web Design Initiative
+# 6. GDPR Compliance Initiative
 ## User Story 1
 
-# Initiative 6. GDPR Compliance Initiative
+# 7. Automated Testing Initiative
 ## User Story 1
 
-# Initiative 7. Automated Testing Initiative
+# 8. Deployment and Monitoring Initiative
 ## User Story 1
 
-# Initiative 8. Deployment and Monitoring Initiative
+# 9. Performance Optimization Initiative
 ## User Story 1
 
-# Initiative 9. Performance Optimization Initiative
-## User Story 1
-
-# Initiative 10. Documentation and Support Initiative
+#  10. Documentation and Support Initiative
 ## User Story 1
