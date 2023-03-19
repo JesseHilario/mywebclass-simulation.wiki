@@ -9,14 +9,14 @@ Welcome to the mywebclass-simulation wiki!
 - Implement Changes for Legal Compliance
 - Test and Resolve Issues
 - Develop a Process for Ongoing Legal Compliance Review
-[User Stories Here](https://github.com/JesseHilario/mywebclass-simulation/wiki/User-Stories-for-Sprint-1#1-legal-compliance-initiative)
+- [Go to user stories](https://github.com/JesseHilario/mywebclass-simulation/wiki/User-Stories-for-Sprint-1#1-legal-compliance-initiative)
 
 ### 2. Internationalization Initiative
 - Conduct Internationalization Research and Analysis
 - Implement Necessary Changes to Support Multiple Languages and Cultures
 - Test and Resolve Issues
 - Develop a Process for Ongoing Internationalization Support
-[User Stories Here](https://github.com/JesseHilario/mywebclass-simulation/wiki/User-Stories-for-Sprint-1#2-internationalization-initiative)
+- [Go to user stories](https://github.com/JesseHilario/mywebclass-simulation/wiki/User-Stories-for-Sprint-1#2-internationalization-initiative)
 
 ### 3. SEO Optimization Initiative
 - Conduct SEO Research and Analysis
