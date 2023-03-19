@@ -1,4 +1,4 @@
-# Initiative 1: Legal Compliance Initiative
+# 1: Legal Compliance Initiative
 ## User Story 1
 "As a legal team member, I want to conduct research on the website's legal compliance to ensure that it is compliant with all relevant laws and regulations." 
 
