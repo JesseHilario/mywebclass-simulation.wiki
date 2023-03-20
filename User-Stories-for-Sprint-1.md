@@ -306,7 +306,7 @@
 
 
 
-# 11. Product Management Initiative
+# 11. Project Management Initiative
 ## User Story 1
 "As a project manager, I want to choose a project management technique (Kanban, Scrum, or Scrumban) for my simulation website project so that I can organize and manage the project efficiently."
 * Priority: high
