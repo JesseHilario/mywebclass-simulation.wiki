@@ -99,3 +99,4 @@ Epics:
 - Measure automated test run times and research ways to improve them and implement measurable improvements
 - Measure deployment run times and research ways to improve them and implement measurable improvements
 - Link to your project DevOps documentation: developer docs and deployment docs
+- [Go to DevOps user stories](https://github.com/JesseHilario/mywebclass-simulation/wiki/User-Stories-for-Sprint-1#12-devops-initiative)
