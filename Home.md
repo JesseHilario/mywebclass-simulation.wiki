@@ -90,3 +90,12 @@ Epics:
 - Hold meetings or stand-ups as needed
 - Use GitHub features to communicate and collaborate with team members
 - [Go to user stories](https://github.com/JesseHilario/mywebclass-simulation/wiki/User-Stories-for-Sprint-1#11-product-management-initiative)
+
+### 12. DevOps Initiative
+Epics:
+- Develop and perform testing with automated tests that can be used to measure site performance in the browser using Playwright
+- Add a slide to your presentation to describe each automated test you create
+- Measure Webpack build times, build size, and research ways to improve them and implement measurable improvements
+- Measure automated test run times and research ways to improve them and implement measurable improvements
+- Measure deployment run times and research ways to improve them and implement measurable improvements
+- Link to your project DevOps documentation: developer docs and deployment docs
