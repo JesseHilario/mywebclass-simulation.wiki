@@ -1,7 +1,7 @@
 # 1: Legal Compliance Initiative
 ## User Story 1
 "As a legal team member, I want to conduct research on the website's legal compliance to ensure that it is compliant with all relevant laws and regulations." 
-* Priority: [Assign a priority to the epic]
+* Priority: High
 * Estimated Effort: [Estimate the effort required to complete the epic]
 * Story Points: [Use the Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) to assign story points to each user story based on its estimated effort required]
 * Acceptance Criteria: [Clearly define what must be accomplished for each user story to be considered complete. Define positive and negative situations such as user entering in wrong data or making a mistake somehow]
@@ -48,7 +48,7 @@
 
 ## User Story 2
 "As a developer, I want to research and implement internationalization features such as language selection and translation to make the website more accessible to international users."
-* Priority: [Assign a priority to the epic]
+* Priority: High
 * Estimated Effort: [Estimate the effort required to complete the epic]
 * Story Points: [Use the Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) to assign story points to each user story based on its estimated effort required]
 * Acceptance Criteria: [Clearly define what must be accomplished for each user story to be considered complete. Define positive and negative situations such as user entering in wrong data or making a mistake somehow]
@@ -71,7 +71,7 @@
 # 3. SEO Optimization Initiative
 ## User Story 1
 "As a marketing team member, I want to conduct SEO research to ensure that the website is optimized for search engines and will rank higher in search results."
-* Priority: [Assign a priority to the epic]
+* Priority: High
 * Estimated Effort: [Estimate the effort required to complete the epic]
 * Story Points: [Use the Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) to assign story points to each user story based on its estimated effort required]
 * Acceptance Criteria: [Clearly define what must be accomplished for each user story to be considered complete. Define positive and negative situations such as user entering in wrong data or making a mistake somehow]
@@ -110,7 +110,7 @@
 
 ## User Story 2
 "As a developer, I want to research and implement web accessibility features such as keyboard navigation and alt text to make the website more accessible."
-* Priority: [Assign a priority to the epic]
+* Priority: High
 * Estimated Effort: [Estimate the effort required to complete the epic]
 * Story Points: [Use the Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) to assign story points to each user story based on its estimated effort required]
 * Acceptance Criteria: [Clearly define what must be accomplished for each user story to be considered complete. Define positive and negative situations such as user entering in wrong data or making a mistake somehow]
@@ -173,7 +173,7 @@
 
 ## User Story 2
 "As a developer, I want to implement GDPR requirements such as cookie consent using Consent API and Javascript with Google Analytics."
-* Priority: [Assign a priority to the epic]
+* Priority: High
 * Estimated Effort: [Estimate the effort required to complete the epic]
 * Story Points: [Use the Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) to assign story points to each user story based on its estimated effort required]
 * Acceptance Criteria: [Clearly define what must be accomplished for each user story to be considered complete. Define positive and negative situations such as user entering in wrong data or making a mistake somehow]
