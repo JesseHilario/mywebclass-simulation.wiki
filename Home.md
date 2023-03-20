@@ -89,3 +89,4 @@ Epics:
 - Add tasks or issues to the board, assigning tasks to team members, and tracking progress
 - Hold meetings or stand-ups as needed
 - Use GitHub features to communicate and collaborate with team members
+- [Go to user stories](https://github.com/JesseHilario/mywebclass-simulation/wiki/User-Stories-for-Sprint-1#11-product-management-initiative)
