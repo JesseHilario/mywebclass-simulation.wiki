@@ -374,12 +374,93 @@
 * Deadline: 3/22/2023
 
 ## User Story 7
-- As a team member, I want to use GitHub features such as labels, milestones, and comments to communicate and collaborate with my team members so that we can work effectively and efficiently.
+"As a team member, I want to use GitHub features such as labels, milestones, and comments to communicate and collaborate with my team members so that we can work effectively and efficiently."
 * Priority: moderate
 * Estimated Effort: 
 * Story Points: 1
 * Acceptance Criteria:
   * Positive = GitHub features are accessible to all team members; Negative = GitHub features are inaccessible
+* Assigned To: Jesse
+* Deadline: 3/20/2023
+
+
+
+
+
+# 12. DevOps Initiative
+
+## User Story 1
+"As a QA engineer, I want to create automated tests using Playwright that can measure site performance in the browser, so that I can ensure that our site is fast and responsive for users."
+* Priority: high
+* Estimated Effort: 
+* Story Points: 8
+* Acceptance Criteria:
+  * Add a slide to your presentation to describe each automated test you create
+  * Wrote Playwright tests to check every requirement identified in your analysis and should have around 40-50 tests
+  * Used the Recorder and ChatGPT to help you write tests
+  * Researched how to make Playwright tests
+  * Identified statistics you want to record related to the performance of running Playwright tests
+  * Recorded statistics at the start of the project and research how to reduce them and propose solutions to implement in the next sprint
+  * Researched how to set up the GitHub action for Playwright reporting to share the recorded videos and screenshots of tests
+  * Positive = all required tests written; Negative = all required tests not written
+* Assigned To: Aristide
+* Deadline: 3/20/2023
+
+## User Story 2
+"As a project manager, I want to track metrics related to Webpack build times and build size, so that I can ensure that we are meeting our performance goals and making measurable improvements over time."
+* Priority: high
+* Estimated Effort: 
+* Story Points: 3
+* Acceptance Criteria:
+  * Measured Webpack build times  
+  * Researched how to implement measurable improvements to build times
+  * Positive = measured and researched; Negative = not measured and researched
+* Assigned To: Jesse
+* Deadline: 3/20/2023
+
+## User Story 3
+"As a QA engineer, I want to measure automated test run times, so that I can identify slow-running tests and optimize our test suite to run faster."
+* Priority: high
+* Estimated Effort: 
+* Story Points: 5
+* Acceptance Criteria:
+  * Measured automated test run times 
+  * Researched how to implement measurable improvements to automated test run times
+  * Positive = measured and researched; Negative = not measured and researched
+* Assigned To: Aristide
+* Deadline: 3/20/2023
+
+## User Story 4
+"As a project manager, I want to integrate automated test run time metrics into our CI/CD pipeline, so that we can identify and fix slow-running tests as part of our regular development process."
+* Priority: medium
+* Estimated Effort: 
+* Story Points: 3
+* Acceptance Criteria:
+  * Research how to set up the GitHub action for Playwright reporting to share the recorded videos and screenshots of tests
+  * Positive = integrated into pipeline; Negative = not integrated
+* Assigned To: Jesse
+* Deadline: 3/20/2023
+
+## User Story 5
+"As a project manager, I want to track metrics related to deployment run times, so that I can ensure that we are meeting our deployment goals and making measurable improvements over time."
+* Priority: high
+* Estimated Effort: 
+* Story Points: 3
+* Acceptance Criteria:
+  * Measured deployment run times 
+  * Researched how to implement measurable improvements to deployment run times
+  * Positive = measured and researched; Negative = not measured and researched
+* Assigned To: Jesse
+* Deadline: 3/20/2023
+
+## User Story 6
+"As a developer, I want to access our project's DevOps documentation (including developer docs and deployment docs) via a single link, so that I can quickly find the information I need to contribute to the project and deploy it to production, and that we can work together effectively and ensure that our project is deployed to production correctly and efficiently."
+* Priority: high
+* Estimated Effort: 
+* Story Points: 1
+* Acceptance Criteria:
+  * Links available to your project DevOps documentation: developer docs and deployment docs
+  * Positive = links available; Negative = links not available
 * Assigned To: Jesse
 * Deadline: 3/20/2023
 
