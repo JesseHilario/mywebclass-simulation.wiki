@@ -80,3 +80,12 @@ Epics:
 - Provide Support for Developers and End-Users for Any Issues That Arise
 - Develop a Process for Ongoing Documentation and Support
 - [Go to user stories](https://github.com/JesseHilario/mywebclass-simulation/wiki/User-Stories-for-Sprint-1#10-documentation-and-support-initiative)
+
+### 11. Product Management
+Epics:
+- Choosing an agile project management technique for the simulation website project
+- Create a new GitHub Project board that reflects the chosen methodology
+- Customize the columns on the team board to match the workflow of the project and chosen methodology
+- Add tasks or issues to the board, assigning tasks to team members, and tracking progress
+- Hold meetings or stand-ups as needed
+- Use GitHub features to communicate and collaborate with team members
