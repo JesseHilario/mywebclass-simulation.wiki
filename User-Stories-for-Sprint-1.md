@@ -302,3 +302,84 @@
 * Assigned To: [Assign the task to a team member who will be responsible for completing it]
 * Deadline: [Set deadlines early, so you have time to account for unexpected situations. Consider using Google Calendar or some other way to keep track of time. GitHub Project isn't very good at visualizing this]
 
+
+
+
+
+# 11. Product Management Initiative
+## User Story 1
+"As a project manager, I want to choose a project management technique (Kanban, Scrum, or Scrumban) for my simulation website project so that I can organize and manage the project efficiently."
+* Priority: high
+* Estimated Effort:
+* Story Points: 1
+* Acceptance Criteria: 
+  * Scenario - Project manager needs to choose a project management (PM) technique
+  * Given - project manager starting new project
+  * When - project manager wants to choose an agile methodology
+  * Then - Positive = a PM technique is chosen; Negative = a PM technique is not chosen
+* Assigned To: Jesse
+* Deadline: 3/19/2023
+
+## User Story 2
+"As a project manager, I want to create a new GitHub Project board that reflects the chosen methodology so that the team can use it to track progress and manage tasks."
+* Priority: high
+* Estimated Effort: 
+* Story Points: 1
+* Acceptance Criteria: 
+  * Scenario - Project manager needs a GitHub Project board
+  * Given - Project manager starting new project
+  * When - Project manager wants to create a project board
+  * Then - Positive = board created; Negative = board not created
+* Assigned To: Jesse
+* Deadline: 3/20/2023
+
+## User Story 3
+"As a project manager, I want to customize the columns on the team board to match the workflow of the project and chosen methodology so that the team can follow the project management process effectively."
+* Priority: moderate
+* Estimated Effort: 
+* Story Points: 1
+* Acceptance Criteria: 
+  * Positive = columns match the workflow of chosen methodology; Negative = columns do not match workflow
+* Assigned To: Jesse
+* Deadline: 3/20/2023
+
+## User Story 4
+"As a team member, I want to add tasks or issues to the board as I create them during the operation of the project so that the team can keep track of the work that needs to be done."
+* Priority: moderate
+* Estimated Effort: 
+* Story Points: 1
+* Acceptance Criteria: 
+  * Positive = team members add issues to the board; Negative = tasks aren't added to the board
+* Assigned To: All team members
+* Deadline: 3/22/2023
+
+## User Story 5
+"As a team member, I want to assign tasks to myself or other team members and track progress by moving them across the board as they are completed so that everyone knows what needs to be done and what has been done."
+* Priority: Low
+* Estimated Effort: 
+* Story Points: 1
+* Acceptance Criteria:
+  * Positive = team member successfully tracks task progress; Negative = team member does not track progress
+* Assigned To: All team members
+* Deadline: 3/22/2023
+
+## User Story 6
+"As a team member, I want to hold meetings or stand-ups as needed to discuss progress, roadblocks, and plans for the next sprint or iteration so that we can work together to complete the project."
+* Priority: Low
+* Estimated Effort:
+* Story Points: 1
+* Acceptance Criteria:
+  * Positive = team meeting(s) held; Negative = team meeting(s) not held
+* Assigned To: All team members
+* Deadline: 3/22/2023
+
+## User Story 7
+- As a team member, I want to use GitHub features such as labels, milestones, and comments to communicate and collaborate with my team members so that we can work effectively and efficiently.
+* Priority: moderate
+* Estimated Effort: 
+* Story Points: 1
+* Acceptance Criteria:
+  * Positive = GitHub features are accessible to all team members; Negative = GitHub features are inaccessible
+* Assigned To: Jesse
+* Deadline: 3/20/2023
+
