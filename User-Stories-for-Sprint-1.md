@@ -344,26 +344,16 @@
 * Deadline: 3/20/2023
 
 ## User Story 4
-"As a team member, I want to add tasks or issues to the board as I create them during the operation of the project so that the team can keep track of the work that needs to be done."
+"As a team member, I want to add tasks or issues to the board as I create them during the operation of the project so that the team can keep track of the work that needs to be done by moving them across the board as they are completed."
 * Priority: moderate
 * Estimated Effort: 
 * Story Points: 1
 * Acceptance Criteria: 
-  * Positive = team members add issues to the board; Negative = tasks aren't added to the board
-* Assigned To: All team members
+  * Positive = team members able to add tasks and moving across task board; Negative = tasks are unable to assign themselves tasks
+* Assigned To: Jesse Hilario
 * Deadline: 3/22/2023
 
 ## User Story 5
-"As a team member, I want to assign tasks to myself or other team members and track progress by moving them across the board as they are completed so that everyone knows what needs to be done and what has been done."
-* Priority: Low
-* Estimated Effort: 
-* Story Points: 1
-* Acceptance Criteria:
-  * Positive = team member successfully tracks task progress; Negative = team member does not track progress
-* Assigned To: All team members
-* Deadline: 3/22/2023
-
-## User Story 6
 "As a team member, I want to hold meetings or stand-ups as needed to discuss progress, roadblocks, and plans for the next sprint or iteration so that we can work together to complete the project."
 * Priority: Low
 * Estimated Effort:
@@ -373,7 +363,7 @@
 * Assigned To: All team members
 * Deadline: 3/22/2023
 
-## User Story 7
+## User Story 6
 "As a team member, I want to use GitHub features such as labels, milestones, and comments to communicate and collaborate with my team members so that we can work effectively and efficiently."
 * Priority: moderate
 * Estimated Effort: 
