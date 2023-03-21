@@ -51,47 +51,7 @@ Epics:
 - Develop a Process for Ongoing GDPR Compliance Support
 - [Go to user stories](https://github.com/JesseHilario/mywebclass-simulation/wiki/User-Stories-for-Sprint-1#6-gdpr-compliance-initiative)
 
-### 7. Automated Testing Initiative
-Epics:
-- Develop and Perform Automated Tests to Measure Site Performance in the Browser Using Playwright
-- Measure Automated Test Times and Research Ways to Improve Them
-- Develop a Process for Ongoing Automated Testing Support
-- [Go to user stories](https://github.com/JesseHilario/mywebclass-simulation/wiki/User-Stories-for-Sprint-1#7-automated-testing-initiative)
-
-### 8. Deployment and Monitoring Initiative
-Epics:
-- Set Up a Deployment for All Team Members to View Progress
-- Measure Deployment Times and Research Ways to Improve Them
-- Develop a Process for Ongoing Deployment and Monitoring Support
-- [Go to user stories](https://github.com/JesseHilario/mywebclass-simulation/wiki/User-Stories-for-Sprint-1#8-deployment-and-monitoring-initiative)
-
-### 9. Performance Optimization Initiative
-Epics:
-- Measure Site Performance and Research Ways to Improve It
-- Implement Measurable Improvements to Site Performance
-- Develop a Process for Ongoing Performance Optimization Support
-- [Go to user stories](https://github.com/JesseHilario/mywebclass-simulation/wiki/User-Stories-for-Sprint-1#9-performance-optimization-initiative)
-
-### 10. Documentation and Support Initiative
-Epics:
-- Create Easy-to-Understand Instructions for Installing the Project on Developers' Computers
-- Create Easy-to-Understand Instructions and Scripts for Deploying the Project and Setting Up the Development Server
-- Develop Documentation for All Features and Functionality of the Website
-- Provide Support for Developers and End-Users for Any Issues That Arise
-- Develop a Process for Ongoing Documentation and Support
-- [Go to user stories](https://github.com/JesseHilario/mywebclass-simulation/wiki/User-Stories-for-Sprint-1#10-documentation-and-support-initiative)
-
-### 11. Project Management Initiative
-Epics:
-- Choosing an agile project management technique for the simulation website project
-- Create a new GitHub Project board that reflects the chosen methodology
-- Customize the columns on the team board to match the workflow of the project and chosen methodology
-- Add tasks or issues to the board, assigning tasks to team members, and tracking progress
-- Hold meetings or stand-ups as needed
-- Use GitHub features to communicate and collaborate with team members
-- [Go to user stories](https://github.com/JesseHilario/mywebclass-simulation/wiki/User-Stories-for-Sprint-1#11-product-management-initiative)
-
-### 12. DevOps Initiative
+### 7. DevOps Initiative
 Epics:
 - Develop and perform testing with automated tests that can be used to measure site performance in the browser using Playwright
 - Add a slide to your presentation to describe each automated test you create
@@ -99,4 +59,15 @@ Epics:
 - Measure automated test run times and research ways to improve them and implement measurable improvements
 - Measure deployment run times and research ways to improve them and implement measurable improvements
 - Link to your project DevOps documentation: developer docs and deployment docs
-- [Go to DevOps user stories](https://github.com/JesseHilario/mywebclass-simulation/wiki/User-Stories-for-Sprint-1#12-devops-initiative)
+- [Go to DevOps user stories](https://github.com/JesseHilario/mywebclass-simulation/wiki/User-Stories-for-Sprint-1#7-devops-initiative)
+
+### 8. Project Management Initiative
+Epics:
+- Choosing an agile project management technique for the simulation website project
+- Create a new GitHub Project board that reflects the chosen methodology
+- Customize the columns on the team board to match the workflow of the project and chosen methodology
+- Add tasks or issues to the board, assigning tasks to team members, and tracking progress
+- Hold meetings or stand-ups as needed
+- Use GitHub features to communicate and collaborate with team members
+- [Go to user stories](https://github.com/JesseHilario/mywebclass-simulation/wiki/User-Stories-for-Sprint-1#8-project-management-initiative)
+
