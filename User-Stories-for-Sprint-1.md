@@ -2,23 +2,23 @@
 ## User Story 1
 "As a legal team member, I want to conduct research on the website's legal compliance to ensure that it is compliant with all relevant laws and regulations." 
 * Priority: High
-* Estimated Effort: [Estimate the effort required to complete the epic]
-* Story Points: [Use the Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) to assign story points to each user story based on its estimated effort required]
-* Acceptance Criteria: [Clearly define what must be accomplished for each user story to be considered complete. Define positive and negative situations such as user entering in wrong data or making a mistake somehow]
-* Assigned To: [Assign the task to a team member who will be responsible for completing it]
-* Deadline: [Set deadlines early, so you have time to account for unexpected situations. Consider using Google Calendar or some other way to keep track of time. GitHub Project isn't very good at visualizing this]
+* Estimated Effort: 16hrs
+* Story Points: 2
+* Acceptance Criteria: The website should have a legal research functionality that allows the legal team member to search for and access relevant laws and regulations. The functionality should be user-friendly, regularly updated, and comply with privacy and security standards.
+* Assigned To: Balaji
+* Deadline: 03/27/2023
 
 
 
 
 ## User Story 2:
 "As a developer, I want to implement necessary changes based on the legal team's recommendations to ensure the website is legally compliant."
-* Priority: [Assign a priority to the epic]
-* Estimated Effort: [Estimate the effort required to complete the epic]
-* Story Points: [Use the Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) to assign story points to each user story based on its estimated effort required]
-* Acceptance Criteria: [Clearly define what must be accomplished for each user story to be considered complete. Define positive and negative situations such as user entering in wrong data or making a mistake somehow]
-* Assigned To: [Assign the task to a team member who will be responsible for completing it]
-* Deadline: [Set deadlines early, so you have time to account for unexpected situations. Consider using Google Calendar or some other way to keep track of time. GitHub Project isn't very good at visualizing this]
+* Priority: High
+* Estimated Effort: 12hrs
+* Story Points: 2
+* Acceptance Criteria: The developer should be able to access a clear list of legal recommendations from the legal team and make necessary changes to the website. The changes should be implemented accurately and efficiently, ensuring that the website is legally compliant.
+* Assigned To: Balaji
+* Deadline: 03/27/2023
 
 
 
