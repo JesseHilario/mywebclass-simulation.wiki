@@ -17,10 +17,10 @@
 * Estimated Effort: 12hrs
 * Story Points: 2
 * Acceptance Criteria: 
-* The legal team's recommendations should be documented in a clear and concise manner, providing specific details on what changes are required for legal compliance.
-* The developer should have access to a clear process for implementing the recommended changes, including any necessary resources or tools.
-* The developer should implement the changes accurately and efficiently, ensuring that the website meets all legal requirements.
-* The changes should be thoroughly tested to confirm that they do not cause any unintended consequences, such as breaking existing website functionality or creating new legal issues.
+    * The legal team's recommendations should be documented in a clear and concise manner, providing specific details on what changes are required for legal compliance.
+    * The developer should have access to a clear process for implementing the recommended changes, including any necessary resources or tools.
+    * The developer should implement the changes accurately and efficiently, ensuring that the website meets all legal requirements.
+    * The changes should be thoroughly tested to confirm that they do not cause any unintended consequences, such as breaking existing website functionality or creating new legal issues.
 * Assigned To: Balaji
 * Deadline: 03/27/2023
 
@@ -156,10 +156,10 @@
 * Estimated Effort: 16hrs
 * Story Points: 2
 * Acceptance Criteria: 
-* The website should be responsive and adjust its layout to fit different screen sizes and orientations.
-* The website should be tested on different devices, including desktops, tablets, and smartphones, to ensure that it is easily viewable and usable on each device.
-* All website content should be readable and accessible on each device, with appropriate font sizes and formatting.
-* Any media, such as images or videos, should be optimized for fast loading on each device without sacrificing quality.
+    * The website should be responsive and adjust its layout to fit different screen sizes and orientations.
+    * The website should be tested on different devices, including desktops, tablets, and smartphones, to ensure that it is easily viewable and usable on each device.
+    * All website content should be readable and accessible on each device, with appropriate font sizes and formatting.
+    * Any media, such as images or videos, should be optimized for fast loading on each device without sacrificing quality.
 * Assigned To: Balaji
 * Deadline: 03/27/2023
 
@@ -169,10 +169,10 @@
 * Estimated Effort: 12hrs
 * Story Points: 2
 * Acceptance Criteria: 
-* The developer should create a responsive content template that will adjust to different screen sizes and orientations.
-* The responsive content template should be compatible with different web browsers and devices, including desktops, tablets, and smartphones.
-* The developer should create a responsive homepage that will adjust to different screen sizes and provide easy navigation to the website's different sections.
-* The responsive homepage should have a visually appealing design that is consistent across all devices and web browsers.
+    * The developer should create a responsive content template that will adjust to different screen sizes and orientations.
+    * The responsive content template should be compatible with different web browsers and devices, including desktops, tablets, and smartphones.
+    * The developer should create a responsive homepage that will adjust to different screen sizes and provide easy navigation to the website's different sections.
+    * The responsive homepage should have a visually appealing design that is consistent across all devices and web browsers.
 * Assigned To: Balaji
 * Deadline: 03/27/2023
 
