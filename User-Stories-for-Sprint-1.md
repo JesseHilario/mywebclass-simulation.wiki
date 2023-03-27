@@ -85,20 +85,20 @@
 ## User Story 1
 "As a marketing team member, I want to conduct SEO research to ensure that the website is optimized for search engines and will rank higher in search results."
 * Priority: High
-* Estimated Effort: [Estimate the effort required to complete the epic]
-* Story Points: [Use the Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) to assign story points to each user story based on its estimated effort required]
-* Acceptance Criteria: [Clearly define what must be accomplished for each user story to be considered complete. Define positive and negative situations such as user entering in wrong data or making a mistake somehow]
-* Assigned To: [Assign the task to a team member who will be responsible for completing it]
-* Deadline: [Set deadlines early, so you have time to account for unexpected situations. Consider using Google Calendar or some other way to keep track of time. GitHub Project isn't very good at visualizing this]
+* Estimated Effort: 6 hours
+* Story Points: 2
+* Acceptance Criteria: Positive: Product Development presentation has SEO research conducted for business requirements; negative: not added to slides
+* Assigned To: Jesse
+* Deadline: 3/27/23
 
 ## User Story 2
 "As a developer, I want to implement changes based on the marketing team's recommendations to optimize the website for search engines."
-* Priority: [Assign a priority to the epic]
-* Estimated Effort: [Estimate the effort required to complete the epic]
-* Story Points: [Use the Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) to assign story points to each user story based on its estimated effort required]
+* Priority: low
+* Estimated Effort: TBD
+* Story Points: TBD
 * Acceptance Criteria: [Clearly define what must be accomplished for each user story to be considered complete. Define positive and negative situations such as user entering in wrong data or making a mistake somehow]
-* Assigned To: [Assign the task to a team member who will be responsible for completing it]
-* Deadline: [Set deadlines early, so you have time to account for unexpected situations. Consider using Google Calendar or some other way to keep track of time. GitHub Project isn't very good at visualizing this]
+* Assigned To: TBD
+* Deadline: Sprint 2
 
 ## User Story 3
 "As a tester, I want to perform testing to ensure that the SEO changes have been implemented correctly and are working as expected."
@@ -242,7 +242,7 @@
 "As a project manager, I want to track metrics related to Webpack build times and build size, so that I can ensure that we are meeting our performance goals and making measurable improvements over time."
 * Priority: high
 * Estimated Effort: 
-* Story Points: 3
+* Story Points: 1
 * Acceptance Criteria:
   * Measured Webpack build times  
   * Researched how to implement measurable improvements to build times
@@ -277,7 +277,7 @@
 "As a project manager, I want to track metrics related to deployment run times, so that I can ensure that we are meeting our deployment goals and making measurable improvements over time."
 * Priority: high
 * Estimated Effort: 
-* Story Points: 3
+* Story Points: 2
 * Acceptance Criteria:
   * Measured deployment run times 
   * Researched how to implement measurable improvements to deployment run times
