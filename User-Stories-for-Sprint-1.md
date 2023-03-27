@@ -16,7 +16,11 @@
 * Priority: High
 * Estimated Effort: 12hrs
 * Story Points: 2
-* Acceptance Criteria: The developer should be able to access a clear list of legal recommendations from the legal team and make necessary changes to the website. The changes should be implemented accurately and efficiently, ensuring that the website is legally compliant.
+* Acceptance Criteria: 
+* The legal team's recommendations should be documented in a clear and concise manner, providing specific details on what changes are required for legal compliance.
+* The developer should have access to a clear process for implementing the recommended changes, including any necessary resources or tools.
+* The developer should implement the changes accurately and efficiently, ensuring that the website meets all legal requirements.
+* The changes should be thoroughly tested to confirm that they do not cause any unintended consequences, such as breaking existing website functionality or creating new legal issues.
 * Assigned To: Balaji
 * Deadline: 03/27/2023
 
@@ -148,21 +152,29 @@
 # 5. Responsive Web Design Initiative
 ## User Story 1
 "As a user, I want the website to be easily viewable on different devices such as desktops, tablets, and smartphones."
-* Priority: [Assign a priority to the epic]
-* Estimated Effort: [Estimate the effort required to complete the epic]
-* Story Points: [Use the Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) to assign story points to each user story based on its estimated effort required]
-* Acceptance Criteria: [Clearly define what must be accomplished for each user story to be considered complete. Define positive and negative situations such as user entering in wrong data or making a mistake somehow]
-* Assigned To: [Assign the task to a team member who will be responsible for completing it]
-* Deadline: [Set deadlines early, so you have time to account for unexpected situations. Consider using Google Calendar or some other way to keep track of time. GitHub Project isn't very good at visualizing this]
+* Priority: High
+* Estimated Effort: 16hrs
+* Story Points: 2
+* Acceptance Criteria: 
+* The website should be responsive and adjust its layout to fit different screen sizes and orientations.
+* The website should be tested on different devices, including desktops, tablets, and smartphones, to ensure that it is easily viewable and usable on each device.
+* All website content should be readable and accessible on each device, with appropriate font sizes and formatting.
+* Any media, such as images or videos, should be optimized for fast loading on each device without sacrificing quality.
+* Assigned To: Balaji
+* Deadline: 03/27/2023
 
 ## User Story 2
 "As a developer, I want to create a responsive content template and homepage that will adjust to different screen sizes."
-* Priority: [Assign a priority to the epic]
-* Estimated Effort: [Estimate the effort required to complete the epic]
-* Story Points: [Use the Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) to assign story points to each user story based on its estimated effort required]
-* Acceptance Criteria: [Clearly define what must be accomplished for each user story to be considered complete. Define positive and negative situations such as user entering in wrong data or making a mistake somehow]
-* Assigned To: [Assign the task to a team member who will be responsible for completing it]
-* Deadline: [Set deadlines early, so you have time to account for unexpected situations. Consider using Google Calendar or some other way to keep track of time. GitHub Project isn't very good at visualizing this]
+* Priority: High
+* Estimated Effort: 12hrs
+* Story Points: 2
+* Acceptance Criteria: 
+* The developer should create a responsive content template that will adjust to different screen sizes and orientations.
+* The responsive content template should be compatible with different web browsers and devices, including desktops, tablets, and smartphones.
+* The developer should create a responsive homepage that will adjust to different screen sizes and provide easy navigation to the website's different sections.
+* The responsive homepage should have a visually appealing design that is consistent across all devices and web browsers.
+* Assigned To: Balaji
+* Deadline: 03/27/2023
 
 ## User Story 3
 "As a tester, I want to perform testing to ensure that the responsive design is working correctly on different devices."
