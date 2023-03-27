@@ -62,7 +62,7 @@
    Make sure to cover utf-8 encoding and languages
    Test cases for positive and negative testing
 * Assigned To: Radhika
-* Deadline: Sprint 1
+* Deadline: 3/27/2023
 
 ## User Story 3
 "As a tester, I want to perform testing to ensure that the internationalization features have been implemented correctly and are working as expected."
@@ -131,7 +131,7 @@
   Check how to implement alternative text for images, keyboard navigation, and ARIA attributes
   How to generate Lighthouse report
 * Assigned To: Radhika
-* Deadline: Sprint 1
+* Deadline: 3/27/2023
 
 ## User Story 3
 "As a tester, I want to perform testing to ensure that the web accessibility changes have been implemented correctly and are working as expected.
