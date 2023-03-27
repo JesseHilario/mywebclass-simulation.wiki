@@ -39,21 +39,28 @@
 # 2. Internationalization Initiative
 ## User Story 1
 "As an international user, I want the website to be available in multiple languages so that I can understand the content."
-* Priority: [Assign a priority to the epic]
-* Estimated Effort: [Estimate the effort required to complete the epic]
-* Story Points: [Use the Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) to assign story points to each user story based on its estimated effort required]
-* Acceptance Criteria: [Clearly define what must be accomplished for each user story to be considered complete. Define positive and negative situations such as user entering in wrong data or making a mistake somehow]
-* Assigned To: [Assign the task to a team member who will be responsible for completing it]
-* Deadline: [Set deadlines early, so you have time to account for unexpected situations. Consider using Google Calendar or some other way to keep track of time. GitHub Project isn't very good at visualizing this]
+* Priority: Low
+* Estimated Effort: 2w
+* Story Points: 13
+* Acceptance Criteria: All language translations for headers/titles , along with currency and date formats should reflect locale of the user
+Checkin  all the relevant changes to the code on the development branch. All test cases should pass in the automated playwright tests
+* Assigned To: Radhika
+* Deadline: Sprint 2 and Sprint 3
 
 ## User Story 2
 "As a developer, I want to research and implement internationalization features such as language selection and translation to make the website more accessible to international users."
 * Priority: High
-* Estimated Effort: [Estimate the effort required to complete the epic]
-* Story Points: [Use the Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) to assign story points to each user story based on its estimated effort required]
-* Acceptance Criteria: [Clearly define what must be accomplished for each user story to be considered complete. Define positive and negative situations such as user entering in wrong data or making a mistake somehow]
-* Assigned To: [Assign the task to a team member who will be responsible for completing it]
-* Deadline: [Set deadlines early, so you have time to account for unexpected situations. Consider using Google Calendar or some other way to keep track of time. GitHub Project isn't very good at visualizing this]
+* Estimated Effort: 1w
+* Story Points: 5
+* Acceptance Criteria:
+   Research on internationalization and localization best practices.
+   Plan how we can incorporate i18n in our website . Automatically or through manual selection
+   Implement language localization, date and time formatting, and currency conversion
+   CheckoutGoogle Translate API, Moment.js, and Currency.js
+   make sure you cover utf-8 and languages
+   Test cases for positive and negative testing
+* Assigned To: Radhika
+* Deadline: Sprint 1
 
 ## User Story 3
 "As a tester, I want to perform testing to ensure that the internationalization features have been implemented correctly and are working as expected."
