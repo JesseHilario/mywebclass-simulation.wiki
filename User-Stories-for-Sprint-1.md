@@ -39,11 +39,13 @@
 # 2. Internationalization Initiative
 ## User Story 1
 "As an international user, I want the website to be available in multiple languages so that I can understand the content."
-* Priority: Low
+* Priority: Medium
 * Estimated Effort: 2w
 * Story Points: 13
-* Acceptance Criteria: All language translations for headers/titles , along with currency and date formats should reflect locale of the user
-Checkin  all the relevant changes to the code on the development branch. All test cases should pass in the automated playwright tests
+* Acceptance Criteria: 
+  All language translations for headers/titles , along with currency and date formats should reflect locale of the user
+  Checkin  all the relevant changes to the code on the development branch. 
+  All test cases should pass in the automated playwright tests
 * Assigned To: Radhika
 * Deadline: Sprint 2 and Sprint 3
 
@@ -57,7 +59,7 @@ Checkin  all the relevant changes to the code on the development branch. All tes
    Plan how we can incorporate i18n in our website . Automatically or through manual selection
    Implement language localization, date and time formatting, and currency conversion
    CheckoutGoogle Translate API, Moment.js, and Currency.js
-   make sure you cover utf-8 and languages
+   Make sure to cover utf-8 encoding and languages
    Test cases for positive and negative testing
 * Assigned To: Radhika
 * Deadline: Sprint 1
@@ -108,21 +110,28 @@ Checkin  all the relevant changes to the code on the development branch. All tes
 # 4. Web Accessibility Initiative
 ## User Story 1
 "As a user with a disability, I want the website to be accessible so that I can use it effectively."
-* Priority: [Assign a priority to the epic]
-* Estimated Effort: [Estimate the effort required to complete the epic]
-* Story Points: [Use the Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) to assign story points to each user story based on its estimated effort required]
-* Acceptance Criteria: [Clearly define what must be accomplished for each user story to be considered complete. Define positive and negative situations such as user entering in wrong data or making a mistake somehow]
-* Assigned To: [Assign the task to a team member who will be responsible for completing it]
-* Deadline: [Set deadlines early, so you have time to account for unexpected situations. Consider using Google Calendar or some other way to keep track of time. GitHub Project isn't very good at visualizing this]
-
+* Priority: Medium
+* Estimated Effort: 1w
+* Story Points: 8
+* Acceptance Criteria: 
+  Implement operability by navigation entire application with TAB
+  Ensure Alt texts are given for images
+  Voice over should be accurate for the html element by using ARIA
+  Fix all issues from lighthouse generated report
+* Assigned To: Radhika
+* Deadline: Sprint 2
 ## User Story 2
 "As a developer, I want to research and implement web accessibility features such as keyboard navigation and alt text to make the website more accessible."
 * Priority: High
-* Estimated Effort: [Estimate the effort required to complete the epic]
-* Story Points: [Use the Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) to assign story points to each user story based on its estimated effort required]
-* Acceptance Criteria: [Clearly define what must be accomplished for each user story to be considered complete. Define positive and negative situations such as user entering in wrong data or making a mistake somehow]
-* Assigned To: [Assign the task to a team member who will be responsible for completing it]
-* Deadline: [Set deadlines early, so you have time to account for unexpected situations. Consider using Google Calendar or some other way to keep track of time. GitHub Project isn't very good at visualizing this]
+* Estimated Effort: 1w
+* Story Points: 5
+* Acceptance Criteria: 
+  Understand accessibility in website
+  Understand resources such as ARIA Authoring Practices, Tenon.io, and WebAIM to ensure proper implementation
+  Check how to implement alternative text for images, keyboard navigation, and ARIA attributes
+  How to generate Lighthouse report
+* Assigned To: Radhika
+* Deadline: Sprint 1
 
 ## User Story 3
 "As a tester, I want to perform testing to ensure that the web accessibility changes have been implemented correctly and are working as expected.
