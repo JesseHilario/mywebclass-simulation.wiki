@@ -192,21 +192,27 @@
 # 6. GDPR Compliance Initiative
 ## User Story 1
 "As a user in the European Union, I want the website to be compliant with GDPR requirements to protect my privacy."
-* Priority: [Assign a priority to the epic]
-* Estimated Effort: [Estimate the effort required to complete the epic]
-* Story Points: [Use the Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) to assign story points to each user story based on its estimated effort required]
-* Acceptance Criteria: [Clearly define what must be accomplished for each user story to be considered complete. Define positive and negative situations such as user entering in wrong data or making a mistake somehow]
-* Assigned To: [Assign the task to a team member who will be responsible for completing it]
-* Deadline: [Set deadlines early, so you have time to account for unexpected situations. Consider using Google Calendar or some other way to keep track of time. GitHub Project isn't very good at visualizing this]
+* Priority: High
+* Estimated Effort: 16hrs
+* Story Points: 3
+* Acceptance Criteria: 
+   * Obtain user consent for data collection and storage, and make it easy for users to withdraw consent if they choose to do so.
+   * Implement data security measures to protect user data, such as encryption and secure storage.
+   * Ensure that the website's privacy policy is clear and transparent, and make it easily accessible to users.
+* Assigned To: Balaji
+* Deadline: Sprint 2
 
 ## User Story 2
 "As a developer, I want to implement GDPR requirements such as cookie consent using Consent API and Javascript with Google Analytics."
 * Priority: High
-* Estimated Effort: [Estimate the effort required to complete the epic]
-* Story Points: [Use the Fibonacci sequence (1, 2, 3, 5, 8, 13, etc.) to assign story points to each user story based on its estimated effort required]
-* Acceptance Criteria: [Clearly define what must be accomplished for each user story to be considered complete. Define positive and negative situations such as user entering in wrong data or making a mistake somehow]
-* Assigned To: [Assign the task to a team member who will be responsible for completing it]
-* Deadline: [Set deadlines early, so you have time to account for unexpected situations. Consider using Google Calendar or some other way to keep track of time. GitHub Project isn't very good at visualizing this]
+* Estimated Effort: 16hrs
+* Story Points: 3
+* Acceptance Criteria: 
+   * Integrate the Consent API into the website to obtain user consent for the use of cookies, and ensure that the website only sets cookies after obtaining user consent.
+   * Use Javascript to implement Google Analytics in a way that complies with GDPR regulations, such as by anonymizing IP addresses and providing an opt-out mechanism.
+   * Test the implementation thoroughly to ensure that it accurately captures user consent and tracks user behavior in compliance with GDPR requirements.
+* Assigned To: Balaji
+* Deadline: Sprint 2
 
 ## User Story 3
 "As a tester, I want to perform testing to ensure that the GDPR requirements have been implemented correctly and are working as expected."
