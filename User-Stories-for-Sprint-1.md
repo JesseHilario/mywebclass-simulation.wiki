@@ -236,8 +236,8 @@
 ## User Story 1
 "As a QA engineer, I want to create automated tests using Playwright that can measure site performance in the browser, so that I can ensure that our site is fast and responsive for users."
 * Priority: high
-* Estimated Effort: 3 weeks
-* Story Points: 8
+* Estimated Effort: 8 hours
+* Story Points: 2
 * Acceptance Criteria:
   * Add a slide to your presentation to describe each automated test you create
   * Wrote Playwright tests to check every requirement identified in your analysis and should have around 40-50 tests
@@ -265,8 +265,8 @@
 ## User Story 3
 "As a QA engineer, I want to measure automated test run times, so that I can identify slow-running tests and optimize our test suite to run faster."
 * Priority: high
-* Estimated Effort: 24 hours
-* Story Points: 5
+* Estimated Effort: 3 hours
+* Story Points: 1
 * Acceptance Criteria:
   * Measured automated test run times 
   * Researched how to implement measurable improvements to automated test run times
